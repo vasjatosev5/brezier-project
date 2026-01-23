@@ -70,4 +70,16 @@ var SVGIcons = {
         // Register and draw the icon
         for (var name in SVGIcons) {
             SVGIcons[name].draw(ctx);
+
         }
+
+ var vizitka = document.getElementById("vizitka");
+    vizitka.addEventListener("click", vizitkap);
+
+    function vizitkap() {
+        Swal.fire({
+            icon: "info",
+            title: "Vizitka",
+            text: "Vasja Tošev 4.ra"
+        });
+    }
